@@ -21,5 +21,5 @@
 // Object.assign(obj1,{a:2},{b:3});
 // console.log(obj1);
 
-let arr=[1,[2,[3]]];
-console.log(arr.flat(1));
+// let arr=[1,[2,[3]]];
+// console.log(arr.flat(1));
