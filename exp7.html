@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Function Declaration vs Expression</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f6fa;
+    text-align:center;
+    padding:40px;
+}
+.container{
+    background:white;
+    width:500px;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+#output{
+    margin-top:20px;
+    text-align:left;
+    background:#eee;
+    padding:10px;
+    border-radius:5px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Function Declaration vs Function Expression</h2>
+<button onclick="runFunctions()">Run Code</button>
+<div id="output"></div>
+</div>
+<script>
+function print(msg){
+document.getElementById("output").innerHTML += msg + "<br>";
+}
+function runFunctions(){
+document.getElementById("output").innerHTML="";
+// Function declaration (hoisting works)
+calls();
+function calls(){
+    print("Hello! from function declaration");
+}
+calls();  //we can call both before and after function
+// Function expression (hoisting not working)
+let call_hi = function(){
+    print("Hi! from function expression");
+}
+call_hi();   //calling after function
+print("variable hoisting of a:");
+print(a)
+var a=10;
+}
+</script>
+</body>
+</html>

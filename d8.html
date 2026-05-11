@@ -1,0 +1,35 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Student Marks Report</h2>
+    <button onclick="processdata()">Process Data</button>
+    <div id="output"></div>
+    <script>
+        function processdata(){
+            let students=[
+                {name:"Inayat" , marks:85},
+                {name:"Nikhil" , marks:40},
+                {name:"Dhruv" , marks:72},
+                {name:"Harshit" , marks:30},
+                {name:"Anika" , marks:90},
+            ];
+            let output=document.getElementById("output");
+            output.innerHTML="";
+            output.innerHTML +="<h3>All Students:</h3>";
+            students.forEach(student=>{
+                output.innerHTML+=student.name+"-"+student.marks+"<br>";
+            });
+            let passed=students.filter(students=>students.marks>=50);
+            output.innerHTML+="<h3>passed students:</h3>";
+            passed.forEach(student=>{
+                output.innerHTML+=student.name+"<br>";
+            })
+        }
+    </script>
+</body>
+</html> -->

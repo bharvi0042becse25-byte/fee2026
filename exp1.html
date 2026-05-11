@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Var Let Const Demo</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f8;
+        text-align: center;
+        padding: 40px;
+    }
+    .container{
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 500px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    button{
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background-color: #0056b3;
+    }
+
+    #output{
+        margin-top: 20px;
+        text-align: left;
+        background: #eee;
+        padding: 10px;
+        border-radius: 5px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>var, let and const Demo</h2>
+
+<button onclick="runDemo()">Run Code</button>
+
+<div id="output"></div>
+</div>
+<script>
+function print(msg){
+    document.getElementById("output").innerHTML += msg + "<br>";
+}
+function runDemo(){
+document.getElementById("output").innerHTML = "";
+var p = 45;
+print("Value of p: " + p);
+let q = 90;
+print("Value of q: " + q);
+const c = 80;
+print("Value of c: " + c);
+p = 40;
+print("Updated value of p: " + p);
+var p = 20;
+print("Variable can be redeclared p: " + p);
+q = 85;
+print("Updated value of q: " + q);
+//value of const cannot be updated
+function demo(){
+    var r = 60;
+    let s = 50;
+    const t = 100;
+    print("value of r, s and t are " + r + ", " + s + " and " + t);
+    r = 70;
+    s = 55;
+    print("Updated values of r and s are " + r + " and " + s);
+}
+demo();
+}
+</script>
+</body>
+</html>

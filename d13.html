@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Click the button to start</h2>
+    <button onclick="showDialog()">Click Me</button>
+    <script>
+        function showDialog(){
+            alert("Welcome!");
+            let name=prompt("enter your name");
+            if (name!=null){
+                let isSure=confirm("is your name "+name+" ?");
+                if(isSure){
+                    let newwin=window.open("https://google.com","_blank");
+                    setTimeout(()=>{
+                        newwin.close();
+                    },3000);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

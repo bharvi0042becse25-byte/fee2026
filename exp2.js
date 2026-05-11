@@ -1,0 +1,16 @@
+let name = "smile";
+let isAdult = true;
+let age = "20";
+let x;
+let y = null;
+var name2 = "Kriti";
+let bignum = 123987456n;
+let symb = Symbol("id");
+console.log("Type of",name,"is",typeof name);
+console.log("Type of",isAdult,"is",typeof isAdult);
+console.log("Type of",age,"is",typeof age);
+console.log("Type of",x,"is",typeof x);
+console.log("Type of",y,"is",typeof y);
+console.log("Type of",name2,"is",typeof name2);
+console.log("Type of",bignum,"is",typeof bignum);
+console.log("Type of",symb,"is",typeof symb);

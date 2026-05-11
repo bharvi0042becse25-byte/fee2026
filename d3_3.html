@@ -1,0 +1,70 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Digital clock</h2>
+    <h1 id="clock"></h1>
+    <script>
+        setInterval(showTime,1000);
+        function showTime(){
+            let time=new Date();
+            document.getElementById("clock").innerHTML=time.toLocaleTimeString();
+        }
+    </script>
+    
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Change Background Color</h2>
+    <button onclick="changeColor()">Change</button>
+    <script>
+        function changeColor(){
+            let colors=["red","lightgreen","blue","yellow","pink","skyblue"];
+            let random = Math.floor(Math.random()*colors.length);
+            document.body.style.backgroundColor=colors[random];
+        }
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Attempts</h2>
+    <input type="password" id="pwd">
+    <button onclick="check()">Submit</button>
+    <p id="msg"></p>
+    <script>
+        let attempts=0;
+        function check(){
+            attempts++;
+            if (document.getElementById("pwd").value==="admin"){
+                document.getElementById("msg").innerHTML="Access Granted";
+            }
+            else if(attempts<3){ document.getElementById("msg").innerHTML="Wrong Pass.Attempts left:"(3-attempts);
+            }
+            else{
+                 document.getElementById("msg").innerHTML="Account locked";
+            }
+            
+        }
+    </script>
+    
+</body>
+</html>

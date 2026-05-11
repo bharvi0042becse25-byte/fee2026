@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Login your page</h2>
+    <input type="text" id="user" placeholder="Username"><br> <br>
+    <input type="password" id="Pass" placeholder="password"><br> <br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+
+    <script>
+        function login(){
+            let u=document.getElementById("user").value;
+            let p=document.getElementById("Pass").value;
+            if(u==="admin" && p==="123"){
+                document.getElementById("msg").innerHTML="login successfully😊";
+            }
+            else{
+                document.getElementById("msg").innerHTML="invalid credentials😒";
+            }
+        }
+    </script>
+    
+</body>
+</html>
