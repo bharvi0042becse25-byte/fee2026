@@ -31,11 +31,11 @@
 // console.log(get_fuc_inner());
 // console.log(get_fuc_inner());
 
-const student={
-    name:"smile",
-    display:function(){
-        console.log(this.name);
-    }
-};
-const showName = student.display.bind(student);
-showName();
+// const student={
+//     name:"smile",
+//     display:function(){
+//         console.log(this.name);
+//     }
+// };
+// const showName = student.display.bind(student);
+// showName();

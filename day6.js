@@ -88,6 +88,6 @@
 // });
 // console.log(failed);
 
-let numbers = [10,20,30];
-let result=numbers.some(num=>num>50);         //at least one should be true
-console.log(result);                          //one of these is true then true
+// let numbers = [10,20,30];
+// let result=numbers.some(num=>num>50);         //at least one should be true
+// console.log(result);                          //one of these is true then true
